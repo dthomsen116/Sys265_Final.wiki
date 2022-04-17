@@ -12,8 +12,8 @@
 | [mgmt1](https://github.com/coledavisbrand/SYS265FINAL/wiki/mgmt1)  | 17.16.1.14  |  Domain Management  |
 | [mgmt2](https://github.com/coledavisbrand/SYS265FINAL/wiki/mgmt2)  | 17.16.1.23  |  Ansible Management  |
 | [util](https://github.com/coledavisbrand/SYS265FINAL/wiki/util)  | 17.16.1.15  |  Util  |
-| [wks1](https://github.com/coledavisbrand/SYS265FINAL/wiki/wks1-&-wks2)  | 17.16.1.21  |  Workstation  |
-| [wks2](https://github.com/coledavisbrand/SYS265FINAL/wiki/wks1-&-wks2)  | 17.16.1.22  |  Workstation  |
+| [wks1](https://github.com/coledavisbrand/SYS265FINAL/wiki/wks1-&-wks2)  | DHCP(.125)  |  Workstation  |
+| [wks2](https://github.com/coledavisbrand/SYS265FINAL/wiki/wks1-&-wks2)  | DHCP(.126)  |  Workstation  |
 | [Milestone 1](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-1)  |  |  Milestone Deliverables|
 | [Milestone 2](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-2)  |  |  Milestone Deliverables|
 | [Milestone 3](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-3)  |  |  Milestone Deliverables|
